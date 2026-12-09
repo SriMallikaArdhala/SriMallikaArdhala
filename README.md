@@ -1,5 +1,36 @@
 ## 😊About Me
-I'm Sri Mallika,a passionate full stack developer enthusiast with a love for building scalable, efficient, and user-friendly applications. With expertise in both front-end and back-end technologies, I enjoy crafting seamless digital experiences that drive results. My tech stack includes JavaScript, React, Node.js, and more. I'm always learning and experimenting with new tools and techniques to stay ahead in the ever-evolving world of web development. Let's connect and build something amazing together!
+## Hey there! 👋 Welcome to My GitHub!
+
+I'm a **Full Stack Java Developer** who enjoys turning ideas into practical applications and solving problems through code.
+
+I love exploring how things work behind the scenes — from designing clean user interfaces to building powerful backend systems. For me, development is not just about writing code; it's about understanding problems, finding better solutions, and creating something meaningful.
+
+### 💡 What I Enjoy
+- Building interactive and user-friendly web applications.
+- Designing REST APIs and developing backend solutions.
+- Exploring Java, Spring Boot, and Microservices.
+- Working with databases and understanding how data flows through applications.
+- Learning new technologies and experimenting with ideas.
+
+### 🛠️ My Tech World
+Java • Spring Boot • Spring JDBC • Hibernate • React.js • JavaScript • HTML • CSS • MySQL • AWS • Docker • Git • Jira
+
+### 🚀 Currently Exploring
+- Microservices Architecture
+- Cloud Technologies and Docker
+- Spring AI and modern AI integrations
+- Writing clean, maintainable, and scalable code.
+
+### 🌱 A Little More About Me
+- Curious by nature, always eager to learn something new.
+- Believe in learning by building real-world projects.
+- Enjoy breaking complex problems into simple solutions.
+- Always open to collaboration, new ideas, and challenging projects.
+
+**"Code. Create. Learn. Repeat."** ✨
+
+Thanks for stopping by! Feel free to explore my repositories and follow my journey as I build, learn, and grow as a developer.
+
 ## 🌐Social Accounts
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ardhalamallika@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/SriMallikaArdhala/)

@@ -7,8 +7,19 @@ I'm Sri Mallika,a passionate full stack developer enthusiast with a love for bui
 ## 💻Technical Stack
 ![JAVA](https://img.shields.io/badge/JAVA-red.svg?style=for-the-badge)
 ![PYTHON](https://img.shields.io/badge/PYTHON-yellow.svg?style=for-the-badge&logo=python&logoColor=black)
-![C](https://img.shields.io/badge/C-green.svg?style=for-the-badge&logo=C&logoColor=black)
-![R](https://img.shields.io/badge/R-red.svg?style=for-the-badge&logo=R&logoColor=black)
+![AWS](https://img.shields.io/badge/AWS-orange.svg?style=for-the-badge&logo=amazonaws&logoColor=white)
+
+![DOCKER](https://img.shields.io/badge/DOCKER-blue.svg?style=for-the-badge&logo=docker&logoColor=white)
+
+![HIBERNATE](https://img.shields.io/badge/HIBERNATE-darkgreen.svg?style=for-the-badge&logo=hibernate&logoColor=white)
+
+![SPRING AI](https://img.shields.io/badge/SPRING_AI-green.svg?style=for-the-badge&logo=spring&logoColor=white)
+
+![SPRING JDBC](https://img.shields.io/badge/SPRING_JDBC-green.svg?style=for-the-badge&logo=spring&logoColor=white)
+
+![JIRA](https://img.shields.io/badge/JIRA-blue.svg?style=for-the-badge&logo=jira&logoColor=white)
+
+![SDLC](https://img.shields.io/badge/SDLC-purple.svg?style=for-the-badge&logo=googlescholar&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![REACT](https://img.shields.io/badge/REACT-green.svg?style=for-the-badge&logo=react&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-lightblue.svg?style=for-the-badge&logo=html5&logoColor=black)

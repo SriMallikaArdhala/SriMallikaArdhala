@@ -1,6 +1,6 @@
-Hey there! 👋 I'm Sri Mallika Ardhala
+## Hey there! 👋 I'm Sri Mallika Ardhala
 
-💻 Full Stack Java Developer | Problem Solver | Continuous Learner
+## 💻 Full Stack Java Developer | Problem Solver | Continuous Learner
 
 Welcome to my GitHub profile! 🚀
 
@@ -8,7 +8,7 @@ I'm a developer who enjoys transforming ideas into functional applications and e
 
 I believe every project is an opportunity to learn something new, improve my skills, and become a better developer.
 
-😊 About Me
+## 😊 About Me
 
 🔭 Currently Working On: Building Java-based applications and exploring real-world backend development.
 

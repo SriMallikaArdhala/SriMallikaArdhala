@@ -5,7 +5,8 @@ I'm Sri Mallika,a passionate full stack developer enthusiast with a love for bui
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/SriMallikaArdhala/)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/sri_mallika_432/)
 ## 💻Technical Stack
-![JAVA](https://img.shields.io/badge/JAVA-red.svg?style=for-the-badge)
+![JAVA](https://img.shields.io/badge/JAVA-orange.svg?style=for-the-badge&logo=openjdk&logoColor=black)
+![MYSQL](https://img.shields.io/badge/MYSQL-blue.svg?style=for-the-badge&logo=mysql&logoColor=black)
 ![PYTHON](https://img.shields.io/badge/PYTHON-yellow.svg?style=for-the-badge&logo=python&logoColor=black)
 ![AWS](https://img.shields.io/badge/AWS-orange.svg?style=for-the-badge&logo=amazonaws&logoColor=black)
 ![DOCKER](https://img.shields.io/badge/DOCKER-blue.svg?style=for-the-badge&logo=docker&logoColor=black)

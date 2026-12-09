@@ -1,35 +1,28 @@
-## 😊About Me
-## Hey there! 👋 Welcome to My GitHub!
+Hey there! 👋 I'm Sri Mallika Ardhala
 
-I'm a **Full Stack Java Developer** who enjoys turning ideas into practical applications and solving problems through code.
+💻 Full Stack Java Developer | Problem Solver | Continuous Learner
 
-I love exploring how things work behind the scenes — from designing clean user interfaces to building powerful backend systems. For me, development is not just about writing code; it's about understanding problems, finding better solutions, and creating something meaningful.
+Welcome to my GitHub profile! 🚀
 
-### 💡 What I Enjoy
-- Building interactive and user-friendly web applications.
-- Designing REST APIs and developing backend solutions.
-- Exploring Java, Spring Boot, and Microservices.
-- Working with databases and understanding how data flows through applications.
-- Learning new technologies and experimenting with ideas.
+I'm a developer who enjoys transforming ideas into functional applications and exploring the technology behind them. I love working across both frontend and backend development, understanding how different components connect, and building solutions that make a difference.
 
-### 🛠️ My Tech World
-Java • Spring Boot • Spring JDBC • Hibernate • React.js • JavaScript • HTML • CSS • MySQL • AWS • Docker • Git • Jira
+I believe every project is an opportunity to learn something new, improve my skills, and become a better developer.
 
-### 🚀 Currently Exploring
-- Microservices Architecture
-- Cloud Technologies and Docker
-- Spring AI and modern AI integrations
-- Writing clean, maintainable, and scalable code.
+😊 About Me
 
-### 🌱 A Little More About Me
-- Curious by nature, always eager to learn something new.
-- Believe in learning by building real-world projects.
-- Enjoy breaking complex problems into simple solutions.
-- Always open to collaboration, new ideas, and challenging projects.
+🔭 Currently Working On: Building Java-based applications and exploring real-world backend development.
 
-**"Code. Create. Learn. Repeat."** ✨
+🌱 Currently Learning: Spring Boot, Microservices, Spring AI, AWS and Docker.
 
-Thanks for stopping by! Feel free to explore my repositories and follow my journey as I build, learn, and grow as a developer.
+👯 Looking to Collaborate On: Java, Spring Boot, Full Stack and innovative software development projects.
+
+🤝 Looking for Help With: Exploring advanced backend concepts, system design and cloud technologies.
+
+💬 Ask Me About: Core Java, OOP, SQL, Spring Boot, REST APIs and Web Development.
+
+⚡ Fun Fact: I enjoy turning complex problems into simple solutions and learning something new through every coding challenge.
+
+🎯 My Goal: To build scalable applications, write clean code, and continuously grow as a software developer.
 
 ## 🌐Social Accounts
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ardhalamallika@gmail.com)
@@ -64,7 +57,25 @@ Thanks for stopping by! Feel free to explore my repositories and follow my journ
 [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=SriMallikaArdhala&layout=compact&theme=radical)]()
 ![Profile Views](https://komarev.com/ghpvc/?username=SriMallikaArdhala&color=blue)
 
+## 💡 What I Enjoy
 
+Creating interactive and user-friendly web applications.
+
+Developing backend services and REST APIs.
+
+Exploring new technologies and experimenting with ideas.
+
+Solving coding challenges and improving problem-solving skills.
+
+Turning creative ideas into practical software solutions.
+
+## ✨ A Little More About My Journey
+
+I don't believe in knowing everything; I believe in staying curious, learning continuously, and getting better with every project.
+
+Code. Create. Explore. Evolve. 🚀
+
+Thanks for visiting my profile! Feel free to explore my repositories, share ideas, or connect with me. Let's learn and build something amazing together! 💙
 
 <!--
 **SriMallikaArdhala/SriMallikaArdhala** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
